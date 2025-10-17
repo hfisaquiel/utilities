@@ -4,21 +4,45 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>URL Unpacker</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="assets/style.css" />
   </head>
 
   <body>
-    <div class="container">
-      <h1>URL Unpacker</h1>
-      <div class="example">
-        Example:
-        <code>scheme://host/path?param1=value1&amp;param2=value2#fragment</code>
+    <main>
+      <div class="container">
+        <h1>URL Unpacker</h1>
+        <div class="example">
+          Example:
+          <code>scheme://host/path?param1=value1&amp;param2=value2#fragment</code>
+        </div>
+        <textarea id="uriInput" placeholder="Paste your URI here"></textarea>
+        <button id="decodeBtn">Decode & Unpack</button>
+        <div id="result"></div>
       </div>
-      <textarea id="uriInput" placeholder="Paste your URI here"></textarea>
-      <button id="decodeBtn">Decode & Unpack</button>
-      <div id="result"></div>
-    </div>
-    <script src="script.js"></script>
+    </main>
+    <footer>
+      <span class="copyright-author">
+        <img
+          src="https://avatars.githubusercontent.com/u/225463518?v=4"
+          alt="Henry Franklin"
+          class="copyright-avatar"
+          width="24"
+          height="24"
+        />
+        Henry Franklin
+        <span style="color: #4f8ef7">
+          <img
+            src="./assets/images/ai-powered.svg"
+            alt="AI"
+            class="copyright-avatar"
+            width="24"
+            height="24"
+          />
+          Powered by AI
+        </span>
+      </span>
+    </footer>
+    <script src="assets/script.js"></script>
     <template id="uri-template">
       <div class="param">
         <dl class="uri-fields">
