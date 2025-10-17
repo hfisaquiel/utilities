@@ -17,7 +17,9 @@ function unpackUri(uri) {
           paramObj.isUri = true;
           paramObj.uriData = unpackUri(paramDecoded);
         }
-      } catch {}
+      } catch {
+        // Intentionally ignore errors when parsing nested URIs
+      }
       result.params.push(paramObj);
     });
 
